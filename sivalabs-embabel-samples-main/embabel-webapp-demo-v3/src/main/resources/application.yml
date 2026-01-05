@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: embabel-webapp-demo-v3
+#  ai:
+#    google:
+#      genai:
+#        api-key: AIzaSyDvQEHo_rjAEdNqbAJFxE3l6GHw5pcazRA
+#        chat:
+#          options:
+#            model: gemini-2.5-flash-lite
+
+embabel:
+  gemini:
+    api-key: ${GEMINI_API_KEY}
+    model: gemini-2.5-flash-lite
+  models:
+    default-llm: gemini-2.5-flash-lite
+#    llms:
+#      gemini-2.5-flash-lite: gemini-2.5-flash-lite
+#    providers:
+#      - name: GoogleGenAI
+#        base-url: https://generativelanguage.googleapis.com/v1beta/openai/
+#        api-key: AIzaSyDvQEHo_rjAEdNqbAJFxE3l6GHw5pcazRA
+#        chat:
+#          - id: gemini-2.5-flash-lite
+#            model: gemini-2.5-flash-lite
+
+logging:
+  level:
+    com:
+      embabel: DEBUG
+      sivalabs: DEBUG
+
